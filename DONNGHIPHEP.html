@@ -178,7 +178,7 @@ p {
 /* ================= SIGNATURE ================= */
 
 .date-place {
-    text-align: center;
+    text-align: right;
     font-style: italic;
     font-size: 14px;
     margin-top: 25px;
@@ -589,43 +589,53 @@ button {
 
     <!-- DATE -->
 
-  <div class="signature-container">
+    <div class="date-place">
 
-    <!-- CỘT BÊN TRÁI -->
-    <div class="signature-box">
-        <div class="signature-title">
-            QUẢN LÝ TRỰC TIẾP
-            <br>
-            <i>(Ký và ghi rõ họ tên)</i>
-        </div>
+        <span id="diaDiem">
+            Đắk Lắk
+        </span>,
+        ngày......
+        <span id="ngayLap"></span>
+        tháng......
+        <span id="thangLap"></span>
+        năm......
+        <span id="namLap"></span>
 
-        <div class="signature-space"></div>
-
-        <div class="signature-name">
-            <b id="chuKyQuanLy"></b>
-        </div>
     </div>
 
-    <!-- CỘT BÊN PHẢI -->
-    <div class="signature-box">
 
-        <div class="date-place">
-            Đắk Lắk, ngày .....
-            tháng ......
-            năm ......
+    <!-- SIGNATURE -->
+
+    <div class="signature-container">
+
+        <!-- QUẢN LÝ TRỰC TIẾP -->
+        <div class="signature-box">
+            <div class="signature-title">
+                <b>QUẢN LÝ TRỰC TIẾP</b><br>
+                <i>(Ký và ghi rõ họ tên)</i>
+            </div>
+
+            <div class="signature-space"></div>
+
+            <div class="signature-name">
+                <b id="chuKyQuanLy"></b>
+            </div>
         </div>
 
-        <div class="signature-title">
-            NGƯỜI LÀM ĐƠN
-            <br>
-            <i>(Ký và ghi rõ họ tên)</i>
+        <!-- NGƯỜI LÀM ĐƠN -->
+        <div class="signature-box">
+            <div class="signature-title">
+                <b>NGƯỜI LÀM ĐƠN</b><br>
+                <i>(Ký và ghi rõ họ tên)</i>
+            </div>
+
+            <div class="signature-space"></div>
+
+            <div class="signature-name">
+                <b id="chuKyHoTen">VĂN THỊ ÚT TRÀ</b>
+            </div>
         </div>
 
-        <div class="signature-space"></div>
-
-        <div class="signature-name">
-            <b id="chuKyHoTen">VĂN THỊ ÚT TRÀ</b>
-        </div>
     </div>
 
 <script>
