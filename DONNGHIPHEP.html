@@ -187,11 +187,10 @@ p {
 }
 
 .signature-container {
-    width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 20px;
-    text-align: center;
+    width: 100%;
     margin-top: 5px;
 }
 
@@ -599,6 +598,8 @@ button {
     <!-- CỘT TRÁI -->
     <div class="signature-box">
 
+        <div class="date-placeholder"></div>
+
         <div class="signature-title">
             QUẢN LÝ TRỰC TIẾP
             <br>
@@ -617,8 +618,7 @@ button {
     <div class="signature-box">
 
         <div class="date-place">
-            <span id="diaDiem">Đắk Lắk</span>,
-            ngày <span id="ngayLap"></span>
+            Đắk Lắk, ngày <span id="ngayLap"></span>
             tháng <span id="thangLap"></span>
             năm <span id="namLap"></span>
         </div>
@@ -632,7 +632,7 @@ button {
         <div class="signature-space"></div>
 
         <div class="signature-name">
-            <b id="chuKyHoTen">VĂN THỊ ÚT TRÀ</b>
+            <b id="chuKyHoTen"></b>
         </div>
 
     </div>
